@@ -8,7 +8,7 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "repository": "https://github.com/yusenthebot/planrelay",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "interface": {
     "displayName": "GPT Connector",
     "shortDescription": "Think on the web. Build in Codex.",

@@ -3,6 +3,8 @@ name = "planrelay"
 version = "0.1.0"
 description = "Authenticated MCP planning relay with a paired local Codex worker"
 requires-python = ">=3.12"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 dependencies = [
     "httpx>=0.28,<1",
     "mcp>=1.28,<2",

@@ -160,4 +160,4 @@ PLANPORT_REAL_SYNC=1 uv run pytest tests/test_repository.py -q
 86%；开启真实沙箱的 worker 测试 44 项通过；真实模型 HTTP 接力和已安装
 PlanPort stdio 代理的结果回读测试 1 项通过。测试仅使用临时合成项目。
 
-MIT License. Not affiliated with OpenAI.
+[MITNC-1.0](../LICENSE). Not affiliated with OpenAI.
